@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/styles/styles.css">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <title>Desafío 3 - Electric Car Store</title>
+</head>
+<!-- En este desafío validaremos nuestros conocimientos de media queries y breakpoints
+aplicados al diseño de layouts responsivos. Para lograrlo, deberás ocupar todos tus
+conocimientos a partir de los requerimientos entregados.
+Lee todo el documento antes de comenzar el desarrollo individual, para asegurarte de tener
+el máximo de puntaje y enfocar bien los esfuerzos.
+Descripción
+En este desafío deberás diseñar una página web para mostrar productos con dos layouts. La
+temática será libre, por lo que puedes utilizar los productos y colores que prefieras, pero
+debes realizar los layouts y mostrar los productos tal como se muestran en las imágenes de
+referencia.
+
+Requerimientos
+1. Diseñar 2 layouts diferentes (Mobile y Escritorio).
+● Considera que la versión de escritorio debe activarse sobre los 576px.
+
+2. Utilizar CSS Grid y su propiedad grid-template-areas para diseñar los diferentes layout.
+
+
+3. Utilizar Flexbox para distribuir los elementos dentro de cada sección de los layouts.
+
+4. La página web deberá contar con 4 secciones:
+● Menú de navegación
+● Sección de filtros de búsqueda
+● Sección Principal
+● Pie de página
+(2 puntos)-->
+
+<body>
+    <div class="grid-container">
+        <div class="div-1">
+            <nav>
+                <div>
+                    <p class="menu-item">
+                        <i class="fa-solid fa-car"></i>
+                        Electrics Cars
+                    </p>
+                    <br>
+                    <i class="fa-solid fa-bars menu-hamburguesa"></i>
+                    <div class="menu-list">
+                        <p class="menu-item">Inicio</p>
+                        <p class="menu-item">Catalogo</p>
+                        <p class="menu-item">Ofertas</p>
+                        <p class="menu-item">Contacto</p>
+                    </div>
+                </div>
+            </nav>
+
+            <section>
+                <p>Ordenar Por:</p>
+                <br>
+                <select id="autos" name="autos" style="width: 100%; height: 30px; border-radius: 5px;">
+                    <option value="Model City Car 001">Model City Car 001</option>
+                    <option value="Model City Car 002">Model City Car 002</option>
+                    <option value="Model City Car 003">Model City Car 003</option>
+                    <option value="Model City Car 004">Model City Car 004</option>
+                </select>
+            </section>
+
+
+            <main class="productos">
+                <div>
+                    <img src="./assets/img/610.webp" alt="Model City Car">
+                    <p>Model City Car</p>
+                    <button>Ver Mas</button>
+                </div>
+                <div>
+                    <img src="./assets/img/610.webp" alt="Model City Car">
+                    <p>Model City Car</p>
+                    <button>Ver Mas</button>
+                </div>
+                <div>
+                    <img src="./assets/img/610.webp" alt="Model City Car">
+                    <p>Model City Car</p>
+                    <button>Ver Mas</button>
+                </div>
+                <div>
+                    <img src="./assets/img/610.webp" alt="Model City Car">
+                    <p>Model City Car</p>
+                    <button>Ver Mas</button>
+                </div>
+                <div>
+                    <img src="./assets/img/610.webp" alt="Model City Car">
+                    <p>Model City Car</p>
+                    <button>Ver Mas</button>
+                </div>
+                <div>
+                    <img src="./assets/img/610.webp" alt="Model City Car">
+                    <p>Model City Car</p>
+                    <button>Ver Mas</button>
+                </div>
+                <div>
+                    <img src="./assets/img/610.webp" alt="Model City Car">
+                    <p>Model City Car</p>
+                    <button>Ver Mas</button>
+                </div>
+                <div>
+                    <img src="./assets/img/610.webp" alt="Model City Car">
+                    <p>Model City Car</p>
+                    <button>Ver Mas</button>
+                    <br>
+                    <br>
+                    <div class="paginacion">
+                        <aside>
+                            <a href="#">&laquo;</a>
+                            <a href="#">1</a>
+                            <a href="#">2</a>
+                            <a href="#">3</a>
+                            <a href="#">&raquo;</a>
+                        </aside>
+                </div>
+            </main>
+            <footer>
+
+                <a href="https://facebook.com" target="_blank">
+                    <i class="fa-brands fa-square-facebook"></i>
+                </a>
+                <a href="https://instagram.com" target="_blank">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <p>Todos los derechos reservados</p>
+            </footer>
+        </div>
+    </div>
+
+
+
+
+</body>
+
+</html>
